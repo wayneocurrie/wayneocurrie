@@ -12,6 +12,17 @@ This GitHub documents my hands-on labs, security research, networking projects a
 
 ## Featured Network Security Projects
 
+### HackWiFi
+
+A Python-based wireless security toolkit designed for **authorized Wi-Fi security testing and controlled lab environments**.
+
+The project combines Python automation with Kali Linux and Aircrack-ng tooling to support hands-on wireless network security testing.
+
+**Technologies:** `Python` `Kali Linux` `Aircrack-ng` `Wireless Security`
+
+[View the HackWiFi repository](https://github.com/wayneocurrie/hackwifi)
+
+---
 ### FortiGate Perimeter Security & DMZ Lab
 
 Designed and implemented an enterprise-style network perimeter using **FortiGate**, with dedicated WAN, LAN, and DMZ security zones.
