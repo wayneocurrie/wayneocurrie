@@ -50,30 +50,6 @@ This GitHub documents my hands-on labs, security research, networking projects, 
 
 ## 🚀 Featured Projects
 
-### 📡 [HackWiFi](https://github.com/wayneocurrie/hackwifi)
-
-A Python-based wireless security toolkit designed for **authorized Wi-Fi security testing and controlled lab environments**.
-
-The project combines Python automation with Kali Linux and Aircrack-ng tooling to support hands-on wireless network security testing.
-
-`Python` `Kali Linux` `Aircrack-ng` `Wireless Security`
-
-[Explore the repository →](https://github.com/wayneocurrie/hackwifi)
-
----
-
-### 🧮 [IPv4 Subnet Calculator](https://github.com/wayneocurrie/SubnettingCalculator)
-
-A Python command-line tool that applies **IPv4 addressing and subnetting concepts** through automation.
-
-The calculator determines network information including network addresses, subnet masks, CIDR prefixes, usable host ranges, broadcast addresses, block sizes, and available hosts.
-
-`Python` `IPv4` `CIDR` `Subnetting` `Network Automation`
-
-[Explore the repository →](https://github.com/wayneocurrie/SubnettingCalculator)
-
----
-
 ### 🔥 FortiGate Perimeter Security & DMZ Lab
 
 Designed and implemented an enterprise-style network perimeter using **FortiGate**, with dedicated WAN, LAN, and DMZ security zones.
@@ -92,7 +68,7 @@ Designed and configured a hierarchical **multi-area OSPF** network with an Area 
 
 The project covers OSPF neighbor establishment, inter-area route propagation, passive interfaces, loopback-based router IDs, troubleshooting, and end-to-end connectivity.
 
-`Cisco IOS` `OSPFv2` `IPv4` `Routing` `Packet Tracer`
+`Cisco IOS` `OSPFv2` `IPv4` `Routing` 
 
 [View the project documentation →](network-security/multi-area-ospf-enterprise-routing-lab.md)
 
@@ -119,6 +95,29 @@ Topics include network segmentation, dedicated IoT VLANs and SSIDs, secure authe
 `IoT Security` `VLANs` `NAC` `SIEM` `Network Segmentation`
 
 [View the security guide →](network-security/how-to-secure-iot-devices.md)
+
+---
+### 📡 [HackWiFi](https://github.com/wayneocurrie/hackwifi)
+
+A Python-based wireless security toolkit designed for **authorized Wi-Fi security testing and controlled lab environments**.
+
+The project combines Python automation with Kali Linux and Aircrack-ng tooling to support hands-on wireless network security testing.
+
+`Python` `Kali Linux` `Aircrack-ng` `Wireless Security`
+
+[Explore the repository →](https://github.com/wayneocurrie/hackwifi)
+
+---
+
+### 🧮 [IPv4 Subnet Calculator](https://github.com/wayneocurrie/SubnettingCalculator)
+
+A Python command-line tool that applies **IPv4 addressing and subnetting concepts** through automation.
+
+The calculator determines network information including network addresses, subnet masks, CIDR prefixes, usable host ranges, broadcast addresses, block sizes, and available hosts.
+
+`Python` `IPv4` `CIDR` `Subnetting` `Network Automation`
+
+[Explore the repository →](https://github.com/wayneocurrie/SubnettingCalculator)
 
 ---
 
