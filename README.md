@@ -1,6 +1,6 @@
 # Wayne Currie
 
-### Network Security Specialist | Network Engineer | Security Automation
+### Network Security Professional
 
 I’m a Network Security Specialist focused on **enterprise networking, network security and automation**.
 
