@@ -14,7 +14,7 @@ I design and troubleshoot networks across Azure, FortiGate, Cisco, Zero Trust Ne
 
 ## Featured work
 
-### [Azure hub-and-spoke network security](https://github.com/wayneocurrie/Azure-Secure-Hub-and-Spoke-Architecture)
+### [Azure Secure Hub-and-Spoke Architecture]https://github.com/wayneocurrie/Azure-Secure-Hub-and-Spoke-Architecture)
 
 I built a lab where a production client could reach a development service on **TCP 8080**. Custom routes on both spokes sent traffic through a Linux firewall in the hub. Azure network security groups and a stateful nftables policy restricted which hosts could initiate connections.
 
