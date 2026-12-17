@@ -5,7 +5,6 @@
 </p>
 
 <p align="center">
-  <a href="https://waynecurrie.net/">Personal Website</a> ·
   <a href="https://www.linkedin.com/in/wayne-currie/">LinkedIn</a> ·
   <a href="https://github.com/wayneocurrie/wayneocurrie/tree/main/network-security">Security labs and technical guides</a>
 </p>
